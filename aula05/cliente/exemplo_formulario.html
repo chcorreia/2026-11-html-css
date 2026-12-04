@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário HTTP</title>
+</head>
+<body>
+
+        <h1>Cadastro Completo (Exemplos de Inputs)</h1>
+
+    <form
+        action="http://localhost:8000/?origem=cliente&versao=1"
+        method="POST"
+        enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Dados Básicos</legend>
+            <p>
+                <label>Texto (Nome):</label>
+                <input type="text" name="nome" placeholder="Digite seu nome">
+            </p>
+
+            <p>
+                <label>Senha:</label>
+                <input type="password" name="senha">
+            </p>
+
+            <p>
+                <label>E-mail:</label>
+                <input type="email" name="email" placeholder="exemplo@email.com">
+            </p>
+
+            <p>
+                <label>Número (Idade):</label>
+                <input type="number" name="idade" min="0" max="120">
+            </p>
+
+            <p>
+                <label>Telefone:</label>
+                <input type="tel" name="telefone" placeholder="(00) 00000-0000">
+            </p>
+
+            <p>
+                <label>URL (Site):</label>
+                <input type="url" name="website" placeholder="https://exemplo.com">
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Seleções e Opções</legend>
+            <p>
+                <label>Checkbox (Interesses):</label><br>
+                <input type="checkbox" name="interesses" value="tecnologia" id="tec"> <label for="tec">Tecnologia</label>
+                <input type="checkbox" name="interesses" value="esportes" id="esp"> <label for="esp">Esportes</label>
+            </p>
+
+            <p>
+                <label>Radio (Gênero):</label><br>
+                <input type="radio" name="genero" value="masculino" id="masc"> <label for="masc">Masculino</label>
+                <input type="radio" name="genero" value="feminino" id="fem"> <label for="fem">Feminino</label>
+                <input type="radio" name="genero" value="outro" id="outro"> <label for="outro">Outro</label>
+            </p>
+
+            <p>
+                <label>Select (Cidade):</label>
+                <select name="cidade">
+                    <option value="">Selecione...</option>
+                    <option value="PB">Pato Branco/PR</option>
+                    <option value="FB">Francisco Beltrão/PR</option>
+                    <option value="RK">Reykjavik, Islândia</option>
+                </select>
+            </p>
+
+            <p>
+                <label>Datalist (Navegador):</label>
+                <input list="navegadores" name="navegador">
+                <datalist id="navegadores">
+                    <option value="Chrome">
+                    <option value="Firefox">
+                    <option value="Safari">
+                    <option value="Edge">
+                </datalist>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Data e Hora</legend>
+            <p>
+                <label>Data:</label>
+                <input type="date" name="data_nascimento">
+            </p>
+
+            <p>
+                <label>Hora:</label>
+                <input type="time" name="hora_agendamento">
+            </p>
+
+            <p>
+                <label>Data e Hora Local:</label>
+                <input type="datetime-local" name="data_hora">
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Outros Inputs</legend>
+            <p>
+                <label>Cor Favorita:</label>
+                <input type="color" name="cor_preferida" value="#0d6efd">
+            </p>
+
+            <p>
+                <label>Range (Nível de Satisfação):</label>
+                <input type="range" name="satisfacao" min="0" max="10">
+            </p>
+
+            <p>
+                <label>Arquivo:</label>
+                <input type="file" name="arquivo">
+            </p>
+
+            <p>
+                <label>Campo Oculto (Hidden):</label>
+                <input type="hidden" name="token" value="xyz123">
+                <span>(Invisível no navegador)</span>
+            </p>
+
+            <p>
+                <label>Área de Texto (Bio):</label><br>
+                <textarea name="bio" rows="4" cols="40"></textarea>
+            </p>
+        </fieldset>
+
+        <div style="margin-top: 20px;">
+            <button type="submit">Enviar formulário</button>
+            <button type="reset">Limpar Tudo</button>
+        </div>
+
+    </form>
+
+</body>
+</html>
