@@ -1,5 +1,0 @@
-clique na pasta servidor (ou nesse arquivo)
-tecle CTRL + ' (ou View/Terminal) para abrir o terminal 
-digite npm start
-
-para encerrar basta teclar CTRL+C duas vezes
