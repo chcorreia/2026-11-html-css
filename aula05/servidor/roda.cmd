@@ -1,0 +1,3 @@
+@echo off
+@echo Executando o servidor...
+python servidor.py
